@@ -24,5 +24,4 @@ df = pd.read_sql(SQL, conn) # pymysql.connect() 를 넘김
 
 st.header("2025년 11월 기준 영화 개봉 순위")
 
-st.subheader("곧 다시 리뉴얼 됩니다.")
 st.dataframe(df)

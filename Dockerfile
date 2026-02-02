@@ -46,4 +46,4 @@ EXPOSE 8501
 ENV MY_NAME=${MY_NAME}
 # CMD ["streamlit", "run", "app.py"]
 # WORKDIR 이라는 명령어로 이미 커서의 위치를 /app으로 옮겼으므로
-CMD ["streamlit", "run", "app.py"]
+CMD ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0.0"]
