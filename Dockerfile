@@ -1,3 +1,19 @@
+# 1.6 버전을 docker hub에 push 한 후에 render.com에 1.6버전으로 재배포해보세요.
+
+# docker run --name st_app4 --env-file=.env -p 8504:8501 -v .:/app -d st_app:1.4
+# 마지막으로 한번 더 build 완료 후
+# docker build -t st_app:1.5 .
+
+# tag를 레지스트리(id)/레포지토리:버전명 으로 바꿔서 
+# docker tag st_app:1.5 kimyeonji3/st_app:1.5
+# docker images
+
+# 원격 dockerhub에 최종 변경사항 push
+# docker push kimyeonji3/st_app:1.5
+
+
+
+
 # 지지난주에 배포했던 streamlit 프로젝트를 이미지에 담아보세요. 
 # run 명령어로 띄워보세요.
 # 2시 30분까지
